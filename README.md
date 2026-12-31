@@ -1,33 +1,30 @@
-# ongs1.co.kr — 오늘공수 다운로드 랜딩 (피그마 701:29269 기준)
+# ongs1.co.kr — 오늘공수 홈페이지 (2026-12-31 디자인 v4)
 
-## 고칠 값
-index.html 아래쪽 CONFIG 한 곳에 다 모여 있습니다.
-  GA_ID         구글 애널리틱스 측정 ID (G-로 시작)
-  PRIVACY_URL   개인정보처리방침 주소 (비우면 링크 자동 숨김)
-  CONTACT_MAIL  문의 이메일 (비우면 링크 자동 숨김)
-  AUTO_REDIRECT true로 바꾸면 접속 즉시 스토어로 이동
-
-## 이미지
-  assets/phone.png  (피그마 701:29305 iPhone 15, 3배 내보내기 · 배경 투명)
-    교체 후 index.html에서 파일명만 바꾸면 됩니다.
+공수달력(앱) + 출퇴근 기록(회사용) 소개 · 도입 문의. 정적 파일만 있고 빌드가 없다. main 에 push 하면 GitHub Pages 가 바로 올린다.
 
 ## 폴더
-  index.html
-  CNAME                          www.ongs1.co.kr
-  assets/
-    pretendard-subset.woff2      이 페이지 글자만 담은 폰트 (56KB, CDN 없어도 안 깨짐)
-    logo-wordmark.png            상단 로고
-    phone.png                    폰 이미지 798x1006 투명 PNG
-    og.png                       카톡·인스타 공유 미리보기
-    favicon.png / apple-touch-icon.png / logo-mark.png
+  index.html                홈페이지
+  manage/index.html         앱에서 회사 관리하기 안내(회사용 웹이 열리면 로그인으로 바꿀 자리)
+  i/index.html              친구 초대(/i/?c=코드) — 앱이 만든 링크가 여기로 온다. 지우지 않는다
+  ad/coupang-300x250.html   앱 광고 자리. 지우지 않는다
+  app-ads.txt               AdMob 확인용. 지우지 않는다
+  CNAME                     www.ongs1.co.kr
+  assets/home/              홈페이지 그림 · 글꼴 · home.css · home.js
+  assets/og-home.png        카톡 · 검색 미리보기
+  assets/og-invite-2.png · logo-white.png   친구 초대 페이지용(새 로고)
+  그 밖의 assets/*          옛 페이지 · 이미 퍼진 링크의 미리보기가 쓴다. 지우지 않는다
 
-## 배포
-1. GitHub 새 저장소 생성 (ongs-dev.github.io는 건드리지 말 것 — app-ads.txt 인증)
-2. 이 폴더 내용 그대로 루트에 커밋
-3. Settings > Pages > Source: main / (root)
-4. Custom domain: www.ongs1.co.kr → 초록 체크 뜨면 Enforce HTTPS
+## 고칠 값 — assets/home/home.js 맨 위 CONFIG
+  스토어 주소 두 개 · 구글 애널리틱스 ID · 문의를 넣는 서버 주소와 공개용 키
 
-## 채널별 유입 구분
-  https://www.ongs1.co.kr/?from=insta
-  https://www.ongs1.co.kr/?from=kakao
-  https://www.ongs1.co.kr/?go=1      접속 즉시 스토어로 이동
+## 도입 문의
+  앱의 도입 문의와 같은 표(inquiries)에 들어가고 같은 디스코드 알림이 온다. 본문에 '보낸 곳: 홈페이지'가 붙는다.
+  적은 이름 · 연락처 · 이메일 · 내용은 애널리틱스에 보내지 않는다.
+
+## 링크
+  /?from=insta · /?from=kakao   유입 구분
+  /?go=1                        휴대폰이면 바로 스토어로
+  휴대폰에서 2초 뒤 스토어로 넘기던 자동 이동은 없앴다(첫 화면에 [앱 설치하기]가 있다).
+
+## 글자를 고칠 때
+  assets/home/pretendard-home.woff2 에는 지금 쓰는 글자만 있다. 없는 글자는 CDN 프리텐다드로 보인다(깨지지 않음).
