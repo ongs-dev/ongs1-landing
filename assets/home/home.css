@@ -8,7 +8,7 @@ button{font:inherit;letter-spacing:inherit;color:inherit;border:0;padding:0;back
 svg{flex:none;display:block}
 header{position:relative;z-index:4;height:84px;background:#fff;border-bottom:1px solid var(--line)}
 .h-inner{max-width:1224px;margin:0 auto;display:flex;align-items:center;height:100%;position:relative}
-.logo{display:block;width:145px;position:relative;flex:none}
+.logo{display:block;width:153px;position:relative;flex:none}
 nav{display:flex;gap:44px;font-weight:520;font-size:17px;position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
 .login{font-weight:590;margin-left:auto;font-size:16px;display:flex;align-items:center;justify-content:center;background:var(--lilac);color:var(--pur);height:44px;padding:0 25px;border-radius:12px}
 .menu{display:none}
@@ -174,7 +174,7 @@ input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--pur);fle
 .seal{display:inline-grid;place-items:center;border-radius:50%;width:64px;height:64px;background:var(--lilac);color:var(--pur);margin-bottom:22px}
 .seal svg{width:31px;height:31px}
 footer .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:22px;justify-content:space-between;padding:52px 0 72px}
-footer .logo{width:121px}
+footer .logo{width:128px}
 .links,.company{display:flex;gap:25px;font-size:16px}
 .links button:first-child{font-weight:595}
 .company{flex-basis:100%;flex-wrap:wrap;font-size:15px;color:var(--muted)}
@@ -197,7 +197,7 @@ dialog::backdrop{background:#11172d69}
 dialog.menuDlg{width:min(100%,var(--sitew,100%));max-width:100%;max-height:100dvh;border-radius:0 0 20px 20px;margin:0 auto auto}
 .menuDlg .dimBody{padding:0 20px 24px}
 .menuDlg .modalTop{height:64px}
-.menuDlg .logo{width:112px}
+.menuDlg .logo{width:118px}
 .menuDlg .modalTop button{margin-right:-5px}
 .menuLine{display:flex;align-items:center;gap:12px;justify-content:space-between;height:66px;border-bottom:1px solid var(--line);font-weight:550;font-size:19px}
 .menuLine small{margin-left:auto;font-weight:440;color:var(--muted);font-size:14px}
@@ -214,7 +214,7 @@ nav{gap:27px;font-size:16px}
 .monthShot,.miniShot{padding:22px}
 }
 @media (min-width:761px) and (max-width:950px){.h-inner{width:95%}
-.logo{width:122px}
+.logo{width:129px}
 nav{gap:17px;font-size:15px}
 .login{padding:0 16px}
 .copy p{font-size:16px}
@@ -243,7 +243,7 @@ input{font-size:15px}
 }
 @media (max-width:760px){header{height:64px}
 .h-inner{width:100%;padding:0 20px}
-.logo{width:112px}
+.logo{width:118px}
 nav{display:none}
 .login{height:34px;padding:0 14px;font-size:14px;border-radius:9px}
 .menu{margin-left:13px;display:grid;place-items:center;width:32px;height:40px;margin-right:-4px}
@@ -361,7 +361,7 @@ footer .wrap{padding:37px 0 54px;gap:20px;flex-direction:column;align-items:flex
 @media(max-width:760px){.fullQR .qrs article img,.fullQR .qrs article h3{display:block}
 .fullQR .qrs article img{width:130px}
 }
-@media (max-width:320px){.h-inner .logo{width:37px}
+@media (max-width:320px){.h-inner .logo{width:112px}
 .h-inner .brandLockup{display:none}
 .h-inner .brandIcon{display:block}
 }
