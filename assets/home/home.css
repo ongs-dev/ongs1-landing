@@ -1,5 +1,5 @@
 /* 오늘공수 홈페이지 — 디자인 v4 (2026-12-31) */
-@font-face{font-family:PretendardHome;src:url(/assets/home/pretendard-home.woff2?v=9) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:PretendardHome;src:url(/assets/home/pretendard-home.woff2?v=10) format("woff2");font-weight:100 900;font-display:swap}
 *{box-sizing:border-box}
 :root{--ink:#1c2138;--body:#444c66;--muted:#60657a;--line:#e3e5f0;--pur:#6243db;--soft:#f4f5fb;--lilac:#f0edff}
 body{padding:0;margin:0;background:white;color:var(--ink);font:450 17px/1.5 PretendardHome,"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;letter-spacing:-.025em;word-break:keep-all}
@@ -688,3 +688,56 @@ figure{margin:0}.dayArt figure{width:46%;max-width:258px}.dayArt figure .device{
 @media (min-width:761px) and (max-width:1130px){.guideBox{gap:4%;padding:44px 4%}.guideText h3{font-size:33px}.gLead{font-size:17px}.gCard{padding:20px 18px 6px}}
 @media (max-width:760px){#daily{padding-bottom:0}#guide{padding-block:20px 68px}.guideBox{display:block;border-radius:24px;padding:28px 20px 24px}.prep{font-size:14px;padding:3px 11px}.guideText h3{font-size:28px;margin-top:10px}.gLead{font-size:16.500px;margin-top:10px}.guideText ul{gap:15px;margin-top:22px}.guideText li b{font-size:18px}.guideText li p{font-size:16px}.guideArt{margin-top:28px}.gAsk,.gAns{font-size:16.500px;padding:10px 15px}.gCard{padding:19px 17px 6px;border-radius:20px;margin-top:8px}.gHead{font-size:18px}.gRow b{font-size:16.500px}.gRow p{font-size:15.500px}}
 .guideBox .gTop{align-items:center}.guideBox .gTop .eyebrow{margin:0!important;padding:0;line-height:1.5;display:block}.guideBox .gTop .prep{line-height:1.5}
+/* ── 1/2 17:02 의견 ── */
+.wideOnly{display:inline}ul.wideOnly{display:grid}
+/* 팀장 · 공무 담당자 화면 — 같은 높이에 나란히 */
+.dayArt .f1,.dayArt .f2{margin-top:0;margin-bottom:-74px}
+/* 공수 마감 한 페이지 카드 — 컴퓨터에서는 크게 */
+.bento .feat{grid-column:span 2;grid-row:span 2;flex-direction:row;align-items:stretch;gap:0;padding:0;background:#e9e3ff}
+.featText{flex:1;min-width:0;padding:56px 0 48px 48px;display:flex;flex-direction:column;justify-content:center}
+.bento .feat h4{font-size:38px;font-weight:710;letter-spacing:-.05em;line-height:1.28;padding:0}.bento .feat p{font-size:19px;padding:0;margin:14px 0 0}
+.feat ul{gap:15px;margin-top:32px}.feat li{display:flex;gap:11px;font-size:18px;font-weight:540;line-height:1.45;letter-spacing:-.03em}.feat li svg{flex:none;width:24px;height:24px;padding:5px;border-radius:50%;background:var(--pur);color:#fff;stroke-width:3.4;margin-top:1px}
+.feat picture{flex:none;width:51%;padding:36px 44px 36px 12px;display:flex;align-items:center}
+.feat .shot{margin:0;border-radius:24px;box-shadow:0 26px 50px -24px #2a1f6a99}
+.pic{margin-top:auto;display:block}
+/* 휴대폰 관리 화면을 위로 · PC 상자는 따로 */
+#mobile .gallery{margin-bottom:0}#pc{padding-block:0 8px}#pc .pcBox{margin-top:0}
+/* 동의 네모 칸 — 기기마다 다르게 보이지 않게 직접 그린다 */
+#ask .agree{align-items:center;gap:11px}
+#ask .agree input[type=checkbox]{-webkit-appearance:none;appearance:none;flex:none;box-sizing:border-box;width:26px;height:26px;min-width:0;margin:0;padding:0;border:1.500px solid #9aa0b5;border-radius:8px;background:#fff center/16px 16px no-repeat;outline:0;box-shadow:none}
+#ask .agree input[type=checkbox]:checked{border-color:var(--pur);background-color:var(--pur);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23fff' stroke-width='2.600' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2.500 8.500 3.700 3.700 7.300-8'/%3E%3C/svg%3E")}
+#ask .agree input[type=checkbox]:focus-visible{outline:2px solid var(--pur);outline-offset:3px}
+#ask .agree input[aria-invalid=true]:not(:checked){border-color:var(--err);outline:0;background-color:#fff6f5}
+@media (min-width:761px) and (max-width:1130px){.bento{grid-template-columns:repeat(6,minmax(0,1fr))}.bento .feat{grid-column:span 6;grid-row:auto}.bento article:nth-child(2),.bento article:nth-child(3){grid-column:span 3}.bento article:nth-child(n+4){grid-column:span 2}.bento article:nth-child(n+4) h4{font-size:19px}.bento article:nth-child(n+4) p{font-size:15.500px}.bento article:nth-child(n+4) h4,.bento article:nth-child(n+4) p{padding-inline:20px}.featText{padding-left:40px}.bento .feat h4{font-size:32px}.feat picture{width:44%}}
+@media (max-width:760px){
+.wideOnly,ul.wideOnly{display:none}
+/* 첫 화면 — 한 줄에 하나씩, 위아래로 */
+.hero{padding-top:40px;padding-bottom:64px;overflow:visible}.hero:before{display:none}
+.kicker{display:none}
+.intro{padding:0 20px}.intro h1{font-size:clamp(40px,12vw,54px);line-height:1.16;letter-spacing:-.055em}
+.intro p{font-size:clamp(16px,4.500vw,19px);line-height:1.55;margin-top:16px}
+.heroRate{margin-top:20px}
+.duo{flex-direction:column;gap:14px;width:min(100% - 40px,520px);margin-top:44px}
+.panel,.panel.work{flex:none;height:236px;border-radius:26px;background:var(--soft);overflow:hidden;text-align:left;display:block}
+.panel.work{background:var(--lilac)}.panel.work:before{display:none}
+.copy{position:relative;z-index:2;width:58%;height:100%;padding:0 0 0 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.panel .role{font-size:15px}.panel h2{font-size:clamp(25px,7.200vw,31px);margin-top:1px}
+.copy p{font-size:clamp(15.500px,4.200vw,17.500px);font-weight:500;color:var(--body);line-height:1.42;margin:7px 0 18px}
+.actions{align-items:flex-start}.hero .actions .btn{width:auto;height:46px;padding:0 17px;font-size:16px}.hero .actions .contact{display:none}
+.stage{position:absolute;left:auto;right:18px;top:30px;width:38%;height:auto;aspect-ratio:auto;transform:none}
+.stage .calendar,.stage .worker{position:static;width:100%;left:auto;top:auto}.stage .laptop{display:none}
+/* 공수달력 — 글 · 그림 · 글 차례로 숨 쉴 틈 */
+.calWrap{gap:0}.calText{display:contents}.calText>.eyebrow,.calText>h2,.calText>.lead{order:1}.calArt{order:2;margin:38px 0 40px}.calText .ticks{order:3;margin:0 0 30px}.calText .score{order:4;margin:0 0 14px}.calText .cta{order:5}
+.calArt .stand .device{width:58%}
+.ticks{gap:14px}.ticks li{font-size:17.500px}
+.bentoTitle{margin-top:84px}
+/* 좌우로 넘기는 카드 — 한 페이지 그림에 맞춘 키 */
+.bento .feat{flex-direction:column;background:#fff}.featText{flex:none;display:block;padding:0}.bento .feat h4{font-size:20px;font-weight:640;letter-spacing:-.035em;line-height:1.35;padding:24px 20px 0}.bento .feat p{font-size:16px;margin:0;padding:6px 20px 18px}
+.feat picture{display:block;width:100%;padding:0;background:#000;flex:1}.feat .shot{border-radius:0;box-shadow:none}
+/* 팀장 · 공무 담당자 화면 */
+.dayArt .f1,.dayArt .f2{margin-top:0;margin-bottom:-46px}
+#mobile.tint .block{padding-block:68px 64px}#daily{padding-top:72px}
+#pc{padding-block:0}
+#ask .agree{font-size:15.500px;line-height:1.4}
+}
+@media (max-width:350px){.copy{padding-left:18px;width:62%}.stage{right:12px;width:36%}.hero .actions .btn{padding:0 13px;font-size:15px}}
