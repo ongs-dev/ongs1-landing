@@ -85,6 +85,14 @@
     document.addEventListener('visibilitychange', function () { setPhase(phase, auto); });
   }
 
+  /* ── 휴대폰 아래 단추 줄 — 첫 화면을 지나면 나오고, 문의 양식에서는 숨는다 ── */
+  var dock = $('#dock'), heroEl = $('#homeHero'), askEl = $('#ask');
+  if (dock && heroEl && 'IntersectionObserver' in window) {
+    var on = { h: true, a: false };
+    var io = new IntersectionObserver(function (r) { r.forEach(function (x) { on[x.target === heroEl ? 'h' : 'a'] = x.isIntersecting; }); dock.classList.toggle('show', !on.h && !on.a); });
+    io.observe(heroEl); io.observe(askEl);
+  }
+
   /* ── 도입 문의 — 앱의 도입 문의와 같은 자리 · 같은 글 모양으로 들어간다 ── */
   var form = $('#contactForm'); if (!form) return;
   var EMPTY = ['회사명을 입력해 주세요.', '현장명을 입력해 주세요.', '담당자 이름을 입력해 주세요.', '연락처를 입력해 주세요.', '이메일을 입력해 주세요.', '문의 내용을 입력해 주세요.', '개인정보 수집 및 이용에 동의해 주세요.'];
